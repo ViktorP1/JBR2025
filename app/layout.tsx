@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "Jansson Bygg & Rör AB",
   description: "Pålitliga och högkvalitativa tjänster inom bygg och VVS",
   generator: "v0.app",
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({
